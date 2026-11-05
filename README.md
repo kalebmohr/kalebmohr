@@ -2,7 +2,7 @@
 
 **Network Engineer | Enterprise Infrastructure, Azure Hybrid Networking & NetDevOps**
 
-I specialize in engineering high-availability enterprise routing & switching, Zero Trust security perimeters, and hybrid Azure cloud architectures. My core identity is grounded in network engineering, leveraging Infrastructure as Code (IaC) and automation strictly to streamline network provisioning, enforce security baselines, and eliminate manual drift.
+I specialize in engineering high-availability enterprise routing & switching, Zero Trust security perimeters, and hybrid Azure cloud architectures. My core identity is grounded in network engineering, leveraging Infrastructure as Code (IaC) and automation strictly to streamline network provisioning, enforce security baselines, and eliminate manual drift. I also specialize in multiple avenues in the network engineering field: enterprise networking, cloud, and data center. I'm a passionate learner, always looking to improve and stay on top of the trending tools and technologies.
 
 ---
 
@@ -17,7 +17,7 @@ I specialize in engineering high-availability enterprise routing & switching, Ze
 ### 🎯 Current Focus & Certification Roadmap
 
 - 🛠️ Building production-grade Terraform modules for Azure hub-and-spoke landing zones
-- 📜 **Certification Path:** Microsoft AZ-700 ➔ CCNP Enterprise (ENCOR + ENARSI + ENAUTO) ➔ HashiCorp Terraform Associate
+- 📜 **Certification Path:** Microsoft AZ-700 ➔ CCNP Enterprise (ENCOR + ENARSI + ENAUTO)
 
 ---
 
