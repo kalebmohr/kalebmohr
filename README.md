@@ -2,14 +2,14 @@
 
 **About Me**
 
-I specialize in engineering high-availability enterprise routing & switching, Zero Trust security perimeters, and hybrid Azure cloud architectures. My core identity is grounded in network engineering, leveraging Infrastructure as Code (IaC) and automation strictly to streamline network provisioning, enforce security baselines, and eliminate manual drift. I also specialize in multiple avenues in the network engineering field: enterprise networking, cloud, and data center. I'm a passionate learner, always looking to improve and stay on top of the trending tools and technologies.
+Network Engineer specializing in global enterprise and hybrid cloud connectivity, Zero Trust architecture, and infrastructure-as-code automation for NetDevOps pipelines. I build resilient, software-defined network backbones and event-driven automation workflows that eliminate configuration drift and accelerate infrastructure delivery.
 
 ---
 
 ### 🎯 Current Focus & Certification Roadmap
+I am actively focusing on upgrading my skillset across hybrid cloud networking, and expanding my architectural and design expertise into more advanced enterprise networking infrastructure. I'm following a specific certification roadmap, detailed below, to assist me in this process.
 
-- 🛠️ Building production-grade Terraform modules for Azure hub-and-spoke landing zones
-- 📜 **Certification Path:** Microsoft AZ-700 ➔ CCNP Enterprise (ENCOR + ENARSI + ENAUTO)
+- 📜 **Certification Path:** Microsoft AZ-700 (Completed) ➔ Cisco CCNP ENCOR (In progress) ➔ Cisco CCNP Enterprise (ENARSI) ➔ Cisco ENAUTO
 
 ---
 
@@ -19,4 +19,4 @@ I specialize in engineering high-availability enterprise routing & switching, Ze
 
 ---
 
-📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/your-profile)
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/kaleb-mohr/)
