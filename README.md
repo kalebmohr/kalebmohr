@@ -16,6 +16,7 @@ I am actively focusing on upgrading my skillset across hybrid cloud networking, 
 ### 📌 Featured Network Repositories
 
 * **[azure-network-architecture](https://github.com/kalebmohr/azure-network-architecture)** – Production-ready Terraform lab architecture provisioning multi-region Azure VNets, UDR routing tables, subnets, and an Azure Firewall baseline. Includes full IaC modules to rapidly replicate and deploy the topology in any Azure sandbox or lab environment.
+* **[aws-transit-gateway-lab](https://github.com/kalebmohr/aws-transit-gateway-lab)** - A lab demonstrating a small hub and spoke topology I designed in AWS using AWS transit gateways and VPCs. I also touch on the technical details on these technologies. I published the Terraform code I wrote that can be used to orchestrate the deployment of the resources, for live testing.
 
 ---
 
