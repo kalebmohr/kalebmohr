@@ -2,7 +2,7 @@
 
 **About Me**
 
-Network Engineer specializing in global enterprise and hybrid cloud connectivity, Zero Trust architecture, and infrastructure-as-code automation for NetDevOps pipelines. I build resilient, software-defined network backbones and event-driven automation workflows that eliminate configuration drift and accelerate infrastructure delivery.
+Network Engineer specializing in global enterprise and hybrid cloud connectivity, Zero Trust architecture, and infrastructure-as-code automation for NetDevOps pipelines. I build resilient, software-defined network backbones and event-driven automation workflows that eliminate configuration drift and accelerate infrastructure delivery. Network infrastructure is my passion, and I enjoy working in all areas of it. Whether that's in the data center, the enterprise, or in the cloud. I enjoy being able to get packets from A to B quickly, reliably, securely, and own production infrastructure that enables large businesses and tech giants to do what they do best.
 
 ---
 
