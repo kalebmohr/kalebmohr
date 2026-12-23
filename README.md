@@ -2,14 +2,16 @@
 
 **About Me**
 
-Network Engineer specializing in global enterprise and hybrid cloud connectivity, Zero Trust architecture, and infrastructure-as-code automation for NetDevOps pipelines. I build resilient, software-defined network backbones and event-driven automation workflows that eliminate configuration drift and accelerate infrastructure delivery. Network infrastructure is my passion, and I enjoy working in all areas of it. Whether that's in the data center, the enterprise, or in the cloud. I enjoy being able to get packets from A to B quickly, reliably, securely, and own production infrastructure that enables large businesses and tech giants to do what they do best.
+I'm a network engineer, focused on bridging the gap between traditional networking, zero trust network access (ZTNA/SASE), automation, and hybrid cloud connectivity. I am an overall enthusiast in this field, and I enjoy getting deep in various tools and technologies, but I mainly specialize in those four pillars. I'm actively working on learning new skills, testing and researching, and building tech for large companies that scale.
 
 ---
 
 ### 🎯 Current Focus & Certification Roadmap
-I am actively focusing on upgrading my skillset across hybrid cloud networking, and expanding my architectural and design expertise into more advanced enterprise networking infrastructure. I'm following a specific certification roadmap, detailed below, to assist me in this process.
+I am actively focusing on upgrading my skillset more widely in enterprise networking, security, and cloud. I'm following a specific certification roadmap, detailed below, to assist me in this process.
 
-- 📜 **Certification Path:** Microsoft AZ-700 (Completed) ➔ Cisco CCNP ENCOR (In progress) ➔ Cisco CCNP Enterprise (ENARSI) ➔ Cisco ENAUTO
+- 📜 **Certification Path:** Microsoft AZ-700 (Completed) ➔ Cisco CCNP ENCOR (In progress) ➔ Cisco CCNP Enterprise (ENARSI)
+
+Once those are done, I will re-evaluate and will most likely pivot over to more security-focused training.
 
 ---
 
