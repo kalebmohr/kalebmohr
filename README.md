@@ -7,9 +7,11 @@ I'm a network engineer, focused on bridging the gap between traditional networki
 ---
 
 ### 🎯 Current Focus & Certification Roadmap
-I am actively focusing on upgrading my skillset more widely in enterprise networking, security, and cloud. I'm following a specific certification roadmap, detailed below, to assist me in this process.
+I am actively focusing on upgrading my skillset as I continue climbing the ladder as a network engineer. I'm following a specific certification roadmap, detailed below, to assist me in both learning more complex infrastructure and technologies, while validating those skills. Here's what I've got going right now:
 
 - 📜 **Certification Path:** Microsoft AZ-700 (Completed) ➔ Cisco CCNP ENCOR (In progress) ➔ Cisco CCNP Enterprise (ENARSI)
+
+Once I finish those certs, I am likely gonna take a break and do big deep dives on advanced network technologies, cloud networking, and security, and eventually work towards getting the CCIE certification. I have not figured out what specialty track I want to pursue yet.
 
 ---
 
