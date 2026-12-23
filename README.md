@@ -2,7 +2,7 @@
 
 **About Me**
 
-I'm a network engineer, focused on bridging the gap between traditional networking, zero trust network access (ZTNA/SASE), automation, and hybrid cloud connectivity. I am an overall enthusiast in this field, and I enjoy getting deep in various tools and technologies, but I mainly specialize in those four pillars. I'm actively working on learning new skills, testing and researching, and building tech for large companies that scale.
+I'm a network engineer, focused on bridging the gap between traditional networking, zero trust network access (ZTNA/SASE), automation, and hybrid cloud connectivity. I am an overall enthusiast in this field, and I enjoy getting deep in various tools and technologies, but I mainly specialize in those four pillars. I'm actively working on learning new skills, testing and researching, and building tech for large companies that scale. I also enjoy teaching others what I've learned, in hopes of helping other people grow with me!
 
 ---
 
@@ -10,8 +10,6 @@ I'm a network engineer, focused on bridging the gap between traditional networki
 I am actively focusing on upgrading my skillset more widely in enterprise networking, security, and cloud. I'm following a specific certification roadmap, detailed below, to assist me in this process.
 
 - 📜 **Certification Path:** Microsoft AZ-700 (Completed) ➔ Cisco CCNP ENCOR (In progress) ➔ Cisco CCNP Enterprise (ENARSI)
-
-Once those are done, I will re-evaluate and will most likely pivot over to more security-focused training.
 
 ---
 
