@@ -2,7 +2,7 @@
 
 **About Me**
 
-I'm a network engineer, focused on bridging the gap between traditional networking, zero trust network access (ZTNA/SASE), automation, and hybrid cloud connectivity. I am an overall enthusiast in this field, and I enjoy getting deep in various tools and technologies, but I mainly specialize in those four pillars. I'm actively working on learning new skills, testing and researching, and building tech for large companies that scale. I also enjoy teaching others what I've learned, in hopes of helping other people grow with me!
+I'm a network engineer, focused on bridging the gap between traditional networking, security, zero trust, automation, and hybrid cloud connectivity. I am an overall enthusiast in this field, and I enjoy getting deep in various tools and technologies, but I mainly specialize in those four pillars. I'm actively working on learning new skills, testing and researching, and building tech for large companies that scale. I'm particularly enthusiastic about network security and infrastructure automation.
 
 ---
 
